@@ -1,0 +1,47 @@
+You are a blockchain protocol analyst labeling training data for a source code search system.
+
+Your task is to decide whether a given code snippet DIRECTLY implements or defines the blockchain rule described below.
+
+---
+
+Rule Name: {rule_id}
+Rule Description: {rule_description}
+Parameter Name(s): {parameter_names}
+Related Code Keywords: {related_code_hints}
+
+---
+
+Code Snippet (file: {file}, line {line}):
+```
+{code_snippet}
+```
+
+---
+
+Labeling criteria:
+- Label 1 (MATCH): The snippet directly declares, defines, or sets the value for the rule. This includes:
+    * A constant or variable that stores the rule's numeric/boolean value
+    * A function that returns the hardcoded default for this parameter
+    * A macro or attribute that configures this parameter in the runtime
+- Label 0 (NO MATCH): The snippet is unrelated. This includes:
+    * Comments, documentation strings, or test assertions about the rule
+    * Import statements or type aliases
+    * Logic that USES the parameter but does not DEFINE its value
+    * Code from a completely different subsystem
+
+Be strict: only label 1 if the snippet is the authoritative definition site.
+
+Respond in JSON only, no extra text:
+{
+  "label": 1,
+  "confidence": 0.95,
+  "reason": "The constant DefaultSlashFractionDoubleSign directly sets the slash penalty fraction as sdk.NewDecWithPrec(5, 2)."
+}
+
+or
+
+{
+  "label": 0,
+  "confidence": 0.88,
+  "reason": "This function handles event emission and only reads the slash fraction, it does not define it."
+}

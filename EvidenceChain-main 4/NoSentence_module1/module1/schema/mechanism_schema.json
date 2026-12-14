@@ -1,0 +1,82 @@
+{
+  "type": "object",
+  "properties": {
+    "mechanism_name": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "rule_type": {
+      "type": "string",
+      "enum": ["reward", "penalty", "consensus", "governance", "transaction", "other"]
+    },
+    "parameters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": { "type": "string" },
+          "value": {
+            "anyOf": [
+              { "type": "string" },
+              { "type": "number" },
+              { "type": "null" }
+            ]
+          },
+          "unit": {
+            "anyOf": [
+              { "type": "string" },
+              { "type": "null" }
+            ]
+          }
+        },
+        "required": ["name", "value", "unit"]
+      }
+    },
+    "conditions": {
+      "anyOf": [
+        { "type": "string" },
+        { "type": "null" }
+      ]
+    },
+    "expected_behavior": {
+      "type": "string"
+    },
+    "related_code_hint": {
+      "type": "array",
+      "items": { "type": "string" }
+    },
+    "source_chunk": {
+      "type": "string"
+    },
+    "evidence_text": {
+      "type": "string"
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "needs_review": {
+      "type": "boolean"
+    },
+    "inference_notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "mechanism_name",
+    "description",
+    "rule_type",
+    "parameters",
+    "conditions",
+    "expected_behavior",
+    "related_code_hint",
+    "source_chunk",
+    "evidence_text",
+    "confidence",
+    "needs_review",
+    "inference_notes"
+  ]
+}

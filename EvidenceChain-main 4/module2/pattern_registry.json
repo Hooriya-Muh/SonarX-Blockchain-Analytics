@@ -1,0 +1,110 @@
+{
+  "cosmos_sdk": {
+    "language": "go",
+    "source_extensions": [".go"],
+    "patterns": [
+      {
+        "id": "default_func",
+        "description": "DefaultXxx() functions that return hardcoded parameter values",
+        "type": "func_name_prefix",
+        "value": "Default",
+        "lineage": "HARDCODED",
+        "example": "func DefaultMaxValidators() uint32 { return 100 }"
+      },
+      {
+        "id": "param_set_pairs",
+        "description": "ParamSetPairs bindings that connect param keys to config variables",
+        "type": "method_call",
+        "value": "ParamSetPairs",
+        "lineage": "CONFIG",
+        "example": "func (p *Params) ParamSetPairs() paramtypes.ParamSetPairs { ... }"
+      },
+      {
+        "id": "new_dec",
+        "description": "sdk.NewDec / sdk.NewDecWithPrec fraction constants",
+        "type": "func_call",
+        "value": "sdk.NewDecWithPrec",
+        "lineage": "HARDCODED",
+        "example": "sdk.NewDecWithPrec(5, 2)"
+      },
+      {
+        "id": "sdk_coin",
+        "description": "sdk.NewInt / sdk.NewCoin token quantity constants",
+        "type": "func_call",
+        "value": "sdk.NewInt",
+        "lineage": "HARDCODED",
+        "example": "sdk.NewInt(1000000)"
+      },
+      {
+        "id": "param_store_key",
+        "description": "Governance param store key byte-slice declarations — parameter can change via on-chain governance",
+        "type": "param_key",
+        "value": "[]byte(\"",
+        "lineage": "GOVERNANCE_DYNAMIC",
+        "example": "var KeyUnbondingTime = []byte(\"UnbondingTime\")"
+      },
+      {
+        "id": "default_const",
+        "description": "const DefaultXxx — compile-time Cosmos SDK parameter constants (e.g. const DefaultMaxValidators uint32 = 100)",
+        "type": "const_prefix",
+        "value": "Default",
+        "lineage": "HARDCODED",
+        "example": "const DefaultMaxValidators uint32 = 100"
+      }
+    ]
+  },
+  "substrate": {
+    "language": "rust",
+    "source_extensions": [".rs"],
+    "patterns": [
+      {
+        "id": "pallet_constant",
+        "description": "#[pallet::constant] attribute marks on-chain constants",
+        "type": "attribute",
+        "value": "#[pallet::constant]",
+        "lineage": "HARDCODED",
+        "example": "#[pallet::constant]\ntype MaxNominators: Get<u32>;"
+      },
+      {
+        "id": "parameter_types",
+        "description": "parameter_types! macro defines configurable pallet parameters",
+        "type": "macro",
+        "value": "parameter_types!",
+        "lineage": "CONFIG",
+        "example": "parameter_types! { pub const MaxNominators: u32 = 256; }"
+      },
+      {
+        "id": "const_decl",
+        "description": "Rust const declarations for numeric protocol constants",
+        "type": "const_decl",
+        "value": "pub const",
+        "lineage": "HARDCODED",
+        "example": "pub const EPOCH_DURATION_IN_BLOCKS: u32 = 10;"
+      },
+      {
+        "id": "get_impl",
+        "description": "Get<T> trait impl used for runtime configuration values",
+        "type": "trait_impl",
+        "value": "impl Get<",
+        "lineage": "CONFIG",
+        "example": "impl Get<u32> for MaxValidators { fn get() -> u32 { 1000 } }"
+      },
+      {
+        "id": "pallet_storage",
+        "description": "#[pallet::storage] attribute marks on-chain storage changeable via governance",
+        "type": "storage_attr",
+        "value": "#[pallet::storage]",
+        "lineage": "GOVERNANCE_DYNAMIC",
+        "example": "#[pallet::storage]\npub type CurrentEra<T> = StorageValue<_, EraIndex>;"
+      },
+      {
+        "id": "runtime_config",
+        "description": "impl Pallet::Config for Runtime { type Param = ConstU32<N>; } — actual parameter values set in Substrate runtime configuration",
+        "type": "runtime_config_impl",
+        "value": "Config for Runtime",
+        "lineage": "CONFIG",
+        "example": "impl staking::Config for Runtime { type BondingDuration = ConstU32<28>; type SessionsPerEra = ConstU32<6>; }"
+      }
+    ]
+  }
+}

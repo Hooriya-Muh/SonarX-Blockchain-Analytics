@@ -1,0 +1,28 @@
+{
+  "chains": [
+    "polkadot_quickdebug"
+  ],
+  "rows": 10,
+  "type_model": {
+    "cv": "train_only",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "label_counts": {
+      "semantic_rule": 2,
+      "scalar_parameter": 4,
+      "runtime_state": 3,
+      "unknown": 1
+    }
+  },
+  "route_model": {
+    "cv": "train_only",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "label_counts": {
+      "passthrough": 5,
+      "needs_review": 1,
+      "llama_fallback": 1,
+      "rpc_only": 3
+    }
+  }
+}

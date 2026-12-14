@@ -1,0 +1,40 @@
+{
+  "rules": [
+    {
+      "symbol_contains": ["MILLI_SEC", "MILLISEC", "_MS", "MILLSEC", "MilliSec", "SLOT_DURATION", "SlotDuration"],
+      "canonical_unit": "s",
+      "scale": 0.001,
+      "log": "ms\u2192s \u00d70.001"
+    },
+    {
+      "symbol_contains": ["BLOCK", "_BLOCKS", "BlockNum", "BLOCKNUM"],
+      "canonical_unit": "blocks",
+      "scale": 1,
+      "log": null
+    },
+    {
+      "symbol_contains": ["Perbill", "PER_BILL", "PERBILL"],
+      "canonical_unit": "%",
+      "scale": 1e-7,
+      "log": "Perbill\u2192% \u00d71e-7"
+    },
+    {
+      "symbol_contains": ["Permill", "PER_MILL", "PERMILL"],
+      "canonical_unit": "%",
+      "scale": 1e-4,
+      "log": "Permill\u2192% \u00d71e-4"
+    },
+    {
+      "value_pattern": "^0x[0-9a-fA-F]+$",
+      "canonical_unit": "decimal",
+      "scale": null,
+      "log": "hex\u2192decimal"
+    },
+    {
+      "value_pattern": "^\\(\\d+,\\s*\\d+\\)$",
+      "canonical_unit": "ratio",
+      "scale": null,
+      "log": "tuple\u2192ratio"
+    }
+  ]
+}

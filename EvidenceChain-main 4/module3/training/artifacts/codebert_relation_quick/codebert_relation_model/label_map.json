@@ -1,0 +1,10 @@
+{
+  "0": "consulted_in",
+  "1": "derived_from_const",
+  "2": "initialized_in",
+  "3": "pruned_by",
+  "4": "queried_by",
+  "5": "updated_in",
+  "6": "used_as_delay_for",
+  "7": "used_as_limit_for"
+}

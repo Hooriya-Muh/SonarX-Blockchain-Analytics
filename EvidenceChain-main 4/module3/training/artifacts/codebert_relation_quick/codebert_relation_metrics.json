@@ -1,0 +1,24 @@
+{
+  "rows": 654,
+  "train_rows": 588,
+  "eval_rows": 66,
+  "labels": [
+    "consulted_in",
+    "derived_from_const",
+    "initialized_in",
+    "pruned_by",
+    "queried_by",
+    "updated_in",
+    "used_as_delay_for",
+    "used_as_limit_for"
+  ],
+  "eval_metrics": {
+    "eval_loss": 0.8347955346107483,
+    "eval_accuracy": 0.696969696969697,
+    "eval_runtime": 26.8113,
+    "eval_samples_per_second": 2.462,
+    "eval_steps_per_second": 0.336,
+    "epoch": 1.0
+  },
+  "model_name": "microsoft/codebert-base"
+}

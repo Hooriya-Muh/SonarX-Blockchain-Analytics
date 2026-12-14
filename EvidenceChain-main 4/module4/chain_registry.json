@@ -1,0 +1,61 @@
+{
+  "_schema_version": 2,
+  "_comment": "Add a new chain here — no code changes required. framework must be 'substrate' or 'cosmos_sdk'.",
+  "polkadot": {
+    "framework": "substrate",
+    "rpc_url": "wss://rpc.polkadot.io",
+    "fallback_urls": [
+      "wss://polkadot.api.onfinality.io/public-ws",
+      "wss://polkadot-rpc.dwellir.com",
+      "wss://1rpc.io/dot"
+    ],
+    "migration_zeroed_storage": [
+      "Staking.ActiveEra",
+      "Staking.CurrentEra",
+      "Staking.ValidatorCount",
+      "Staking.MinNominatorBond",
+      "Staking.MinValidatorBond",
+      "Staking.MinimumValidatorCount",
+      "Staking.MinimumActiveStake",
+      "Staking.MinCommission",
+      "Staking.SlashRewardFraction",
+      "Staking.CanceledSlashPayout",
+      "Staking.BondedEras",
+      "Staking.ForceEra",
+    ],
+    "migration_note": "pallet-staking-async migration (RFC-0128) zeroed old pallet-staking storage. NominationPools storage is unaffected — pools remain active on Polkadot mainnet."
+  },
+  "kusama": {
+    "framework": "substrate",
+    "rpc_url": "wss://kusama-rpc.polkadot.io",
+    "fallback_urls": [
+      "wss://kusama.api.onfinality.io/public-ws",
+      "wss://kusama-rpc.dwellir.com"
+    ]
+  },
+  "westend": {
+    "framework": "substrate",
+    "rpc_url": "wss://westend-rpc.polkadot.io",
+    "fallback_urls": []
+  },
+  "rococo": {
+    "framework": "substrate",
+    "rpc_url": "wss://rococo-rpc.polkadot.io",
+    "fallback_urls": []
+  },
+  "cosmos": {
+    "framework": "cosmos_sdk",
+    "rpc_url": "https://cosmos-rest.publicnode.com",
+    "fallback_urls": []
+  },
+  "osmosis": {
+    "framework": "cosmos_sdk",
+    "rpc_url": "https://lcd.osmosis.zone",
+    "fallback_urls": []
+  },
+  "celestia": {
+    "framework": "cosmos_sdk",
+    "rpc_url": "https://api.celestia.pops.one",
+    "fallback_urls": []
+  }
+}

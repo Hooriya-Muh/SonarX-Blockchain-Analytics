@@ -1,0 +1,74 @@
+{
+  "_schema_version": 2,
+  "substrate": {
+    "block_paths": [
+      "benchmark", "benchmarking", "weights",
+      "mock", "test", "tests", "fixtures",
+      "bridges",
+      "/primitives/",
+      "/node/",
+      "/client/",
+      "/rpc",
+      "/runtimes/",
+      "/docs/"
+    ],
+    "pallet_paths": [
+      "frame/staking",
+      "frame/staking-async",
+      "frame/nomination-pools",
+      "frame/election-provider-multi-phase",
+      "frame/election-provider-multi-block",
+      "frame/bags-list",
+      "frame/session",
+      "frame/babe",
+      "frame/grandpa",
+      "frame/beefy",
+      "frame/offences",
+      "frame/im-online",
+      "frame/fast-unstake",
+      "frame/delegated-staking",
+      "frame/parachain-staking",
+      "frame/sassafras",
+      "cumulus/parachains/runtimes/staking-async",
+      "substrate/frame/staking-async/runtimes",
+      "polkadot/runtime/westend",
+      "polkadot/runtime/rococo",
+      "polkadot/runtime/polkadot",
+      "polkadot/runtime/kusama",
+      "frame/treasury",
+      "frame/referenda",
+      "frame/democracy",
+      "frame/conviction-voting",
+      "frame/ranked-collective",
+      "frame/broker",
+      "frame/parameters"
+    ],
+    "asset_block_paths": [
+      "asset-conversion",
+      "asset-rewards",
+      "asset-hub",
+      "frame/assets",
+      "frame/nfts",
+      "frame/uniques",
+      "frame/lottery"
+    ]
+  },
+  "cosmos_sdk": {
+    "block_paths": [
+      "simulation",
+      "cli",
+      "legacy",
+      "testutil",
+      "_test"
+    ],
+    "module_paths": [
+      "x/staking",
+      "x/slashing",
+      "x/gov",
+      "x/distribution",
+      "x/mint",
+      "x/evidence",
+      "x/crisis"
+    ]
+  }
+}

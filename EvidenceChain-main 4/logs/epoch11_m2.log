@@ -1,0 +1,22 @@
+
+============================================================
+  Module 2 — Code Indexing  |  chain: polkadot_quick
+============================================================
+
+[repo_cloner] Skipping — repo and index already exist: paritytech__polkadot-sdk
+[fingerprinter] Cache hit — paritytech__polkadot-sdk: substrate
+[pipeline] Framework detected: substrate
+[pipeline] Taking code-first path
+[code_inventory] Scanning 3383 substrate source files
+[code_inventory] Total AST hits: 10050
+[code_inventory] Final code-first inventory: 243 symbols
+[const_index] Saved 7309 fqname entries -> C:\EvidenceChain\workspace\polkadot_quick\cache\const_index.json
+[pipeline] Loaded 2 rule seeds from C:\EvidenceChain\workspace\polkadot_quick\docs\polkadot_quick_claims.jsonl
+[pipeline] Structural cache: file_graphs=44 symbol_contexts=243 structural_edges=108
+[pipeline] ProofUnits: 108 -> C:\EvidenceChain\workspace\polkadot_quick\docs\polkadot_quick_proof_units.jsonl
+
+[pipeline] Code inventory: 243 -> C:\EvidenceChain\workspace\polkadot_quick\docs\polkadot_quick_code_inventory.jsonl
+[pipeline] Code claims: 243 -> C:\EvidenceChain\workspace\polkadot_quick\docs\polkadot_quick_code_claims.jsonl
+[pipeline] Linked doc claims: 1 -> C:\EvidenceChain\workspace\polkadot_quick\docs\polkadot_quick_linked_claims.jsonl
+[pipeline] Docs-only claims: 1 -> C:\EvidenceChain\workspace\polkadot_quick\docs\polkadot_quick_docs_only_claims.jsonl
+[pipeline] Unified claims: 245 -> C:\EvidenceChain\workspace\polkadot_quick\docs\polkadot_quick_all_claims.jsonl

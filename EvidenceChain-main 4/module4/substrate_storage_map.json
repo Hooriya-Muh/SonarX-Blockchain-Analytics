@@ -1,0 +1,422 @@
+{
+  "MILLISECS_PER_BLOCK": {
+    "pallet": "Babe",
+    "storage": "ExpectedBlockTime"
+  },
+  "ExpectedBlockTime": {
+    "pallet": "Babe",
+    "storage": "ExpectedBlockTime"
+  },
+  "EpochDuration": {
+    "pallet": "Babe",
+    "storage": "EpochDuration"
+  },
+  "MaxNominations": {
+    "pallet": "Staking",
+    "storage": "MaxNominations"
+  },
+  "BondingDuration": {
+    "pallet": "Staking",
+    "storage": "BondingDuration"
+  },
+  "SlashDeferDuration": {
+    "pallet": "Staking",
+    "storage": "SlashDeferDuration"
+  },
+  "SessionsPerEra": {
+    "pallet": "Staking",
+    "storage": "SessionsPerEra"
+  },
+  "ValidatorCount": {
+    "pallet": "Staking",
+    "storage": "ValidatorCount"
+  },
+  "MinimumValidatorCount": {
+    "pallet": "Staking",
+    "storage": "MinimumValidatorCount"
+  },
+  "MaxValidatorCount": {
+    "pallet": "Staking",
+    "storage": "ValidatorCount"
+  },
+  "SlashFraction": {
+    "pallet": "Staking",
+    "storage": "SlashRewardFraction"
+  },
+  "VotingPeriod": {
+    "pallet": "Democracy",
+    "storage": "VotingPeriod"
+  },
+  "EnactmentPeriod": {
+    "pallet": "Democracy",
+    "storage": "EnactmentPeriod"
+  },
+  "LaunchPeriod": {
+    "pallet": "Democracy",
+    "storage": "LaunchPeriod"
+  },
+  "MinimumDeposit": {
+    "pallet": "Democracy",
+    "storage": "MinimumDeposit"
+  },
+  "FastTrackVotingPeriod": {
+    "pallet": "Democracy",
+    "storage": "FastTrackVotingPeriod"
+  },
+  "CooloffPeriod": {
+    "pallet": "Democracy",
+    "storage": "CooloffPeriod"
+  },
+  "SpendPeriod": {
+    "pallet": "Treasury",
+    "storage": "SpendPeriod"
+  },
+  "Burn": {
+    "pallet": "Treasury",
+    "storage": "Burn"
+  },
+  "ProposalBond": {
+    "pallet": "Treasury",
+    "storage": "ProposalBond"
+  },
+  "ProposalBondMinimum": {
+    "pallet": "Treasury",
+    "storage": "ProposalBondMinimum"
+  },
+  "MaxApprovals": {
+    "pallet": "Treasury",
+    "storage": "MaxApprovals"
+  },
+  "Period": {
+    "pallet": "Session",
+    "storage": "SessionLength"
+  },
+  "Offset": {
+    "pallet": "Session",
+    "storage": "Offset"
+  },
+  "UnsignedPhase": {
+    "pallet": "ElectionProviderMultiPhase",
+    "storage": "UnsignedPhase"
+  },
+  "SignedPhase": {
+    "pallet": "ElectionProviderMultiPhase",
+    "storage": "SignedPhase"
+  },
+  "Disputes": {
+    "pallet": "ParasDisputes",
+    "storage": "Disputes"
+  },
+  "ClaimedRewards": {
+    "pallet": "Staking",
+    "storage": "ClaimedRewards"
+  },
+  "MinCommission": {
+    "pallet": "Staking",
+    "storage": "MinCommission"
+  },
+  "MaxStakedRewards": {
+    "pallet": "Staking",
+    "storage": "MaxStakedRewards"
+  },
+  "ActiveEra": {
+    "pallet": "Staking",
+    "storage": "ActiveEra"
+  },
+  "ActiveValidatorIndices": {
+    "pallet": "ParasShared",
+    "storage": "ActiveValidatorIndices"
+  },
+  "ActiveValidatorKeys": {
+    "pallet": "ParasShared",
+    "storage": "ActiveValidatorKeys"
+  },
+  "BeefyAuthorities": {
+    "pallet": "BeefyMmrLeaf",
+    "storage": "BeefyAuthorities"
+  },
+  "BeefyNextAuthorities": {
+    "pallet": "BeefyMmrLeaf",
+    "storage": "BeefyNextAuthorities"
+  },
+  "Bonded": {
+    "pallet": "Staking",
+    "storage": "Bonded"
+  },
+  "BondedEras": {
+    "pallet": "Staking",
+    "storage": "BondedEras"
+  },
+  "BondedPools": {
+    "pallet": "NominationPools",
+    "storage": "BondedPools"
+  },
+  "BufferedSessionChanges": {
+    "pallet": "Initializer",
+    "storage": "BufferedSessionChanges"
+  },
+  "CanceledSlashPayout": {
+    "pallet": "Staking",
+    "storage": "CanceledSlashPayout"
+  },
+  "CurrentEra": {
+    "pallet": "Staking",
+    "storage": "CurrentEra"
+  },
+  "CurrentPlannedSession": {
+    "pallet": "Staking",
+    "storage": "CurrentPlannedSession"
+  },
+  "CurrentSessionIndex": {
+    "pallet": "ParasShared",
+    "storage": "CurrentSessionIndex"
+  },
+  "DisabledValidators": {
+    "pallet": "Session",
+    "storage": "DisabledValidators"
+  },
+  "EarliestStoredSession": {
+    "pallet": "ParaSessionInfo",
+    "storage": "EarliestStoredSession"
+  },
+  "EpochConfig": {
+    "pallet": "Babe",
+    "storage": "EpochConfig"
+  },
+  "EpochIndex": {
+    "pallet": "Babe",
+    "storage": "EpochIndex"
+  },
+  "EpochStart": {
+    "pallet": "Babe",
+    "storage": "EpochStart"
+  },
+  "ErasStakersOverview": {
+    "pallet": "Staking",
+    "storage": "ErasStakersOverview"
+  },
+  "ErasStakersPaged": {
+    "pallet": "Staking",
+    "storage": "ErasStakersPaged"
+  },
+  "ErasStartSessionIndex": {
+    "pallet": "Staking",
+    "storage": "ErasStartSessionIndex"
+  },
+  "ErasToCheckPerBlock": {
+    "pallet": "FastUnstake",
+    "storage": "ErasToCheckPerBlock"
+  },
+  "ErasTotalStake": {
+    "pallet": "Staking",
+    "storage": "ErasTotalStake"
+  },
+  "ErasValidatorPrefs": {
+    "pallet": "Staking",
+    "storage": "ErasValidatorPrefs"
+  },
+  "ErasValidatorReward": {
+    "pallet": "Staking",
+    "storage": "ErasValidatorReward"
+  },
+  "ForceEra": {
+    "pallet": "Staking",
+    "storage": "ForceEra"
+  },
+  "GlobalMaxCommission": {
+    "pallet": "NominationPools",
+    "storage": "GlobalMaxCommission"
+  },
+  "LastPrunedSession": {
+    "pallet": "ParasDisputes",
+    "storage": "LastPrunedSession"
+  },
+  "MaxNominatorsCount": {
+    "pallet": "Staking",
+    "storage": "MaxNominatorsCount"
+  },
+  "MaxValidatorsCount": {
+    "pallet": "Staking",
+    "storage": "MaxValidatorsCount"
+  },
+  "MinCreateBond": {
+    "pallet": "NominationPools",
+    "storage": "MinCreateBond"
+  },
+  "MinJoinBond": {
+    "pallet": "NominationPools",
+    "storage": "MinJoinBond"
+  },
+  "MinNominatorBond": {
+    "pallet": "Staking",
+    "storage": "MinNominatorBond"
+  },
+  "MinValidatorBond": {
+    "pallet": "Staking",
+    "storage": "MinValidatorBond"
+  },
+  "MinimumActiveStake": {
+    "pallet": "Staking",
+    "storage": "MinimumActiveStake"
+  },
+  "NextEpochConfig": {
+    "pallet": "Babe",
+    "storage": "NextEpochConfig"
+  },
+  "NextSessionChangesValidators": {
+    "pallet": "StakingAhClient",
+    "storage": "NextSessionChangesValidators"
+  },
+  "NominatorSlashInEra": {
+    "pallet": "Staking",
+    "storage": "NominatorSlashInEra"
+  },
+  "Nominators": {
+    "pallet": "Staking",
+    "storage": "Nominators"
+  },
+  "PendingEpochConfigChange": {
+    "pallet": "Babe",
+    "storage": "PendingEpochConfigChange"
+  },
+  "RewardPools": {
+    "pallet": "NominationPools",
+    "storage": "RewardPools"
+  },
+  "SessionExecutorParams": {
+    "pallet": "ParaSessionInfo",
+    "storage": "SessionExecutorParams"
+  },
+  "SessionStartBlock": {
+    "pallet": "ParaScheduler",
+    "storage": "SessionStartBlock"
+  },
+  "Sessions": {
+    "pallet": "ParaSessionInfo",
+    "storage": "Sessions"
+  },
+  "SetIdSession": {
+    "pallet": "Beefy",
+    "storage": "SetIdSession"
+  },
+  "SkippedEpochs": {
+    "pallet": "Babe",
+    "storage": "SkippedEpochs"
+  },
+  "SlashRewardFraction": {
+    "pallet": "Staking",
+    "storage": "SlashRewardFraction"
+  },
+  "SpanSlash": {
+    "pallet": "Staking",
+    "storage": "SpanSlash"
+  },
+  "UnappliedSlashes": {
+    "pallet": "ParasSlashing",
+    "storage": "UnappliedSlashes"
+  },
+  "ValidatorGroups": {
+    "pallet": "ParaScheduler",
+    "storage": "ValidatorGroups"
+  },
+  "ValidatorPoints": {
+    "pallet": "StakingAhClient",
+    "storage": "ValidatorPoints"
+  },
+  "ValidatorSetAppliedAt": {
+    "pallet": "StakingAhClient",
+    "storage": "ValidatorSetAppliedAt"
+  },
+  "ValidatorSetCounts": {
+    "pallet": "ParasSlashing",
+    "storage": "ValidatorSetCounts"
+  },
+  "ValidatorSetId": {
+    "pallet": "Beefy",
+    "storage": "ValidatorSetId"
+  },
+  "ValidatorSlashInEra": {
+    "pallet": "Staking",
+    "storage": "ValidatorSlashInEra"
+  },
+  "Validators": {
+    "pallet": "Session",
+    "storage": "Validators"
+  },
+  "VirtualStakers": {
+    "pallet": "Staking",
+    "storage": "VirtualStakers"
+  },
+  "ErasRewardPoints": {
+    "pallet": "Staking",
+    "storage": "ErasRewardPoints"
+  },
+  "OldestRelayParentSession": {
+    "pallet": "ParasShared",
+    "storage": "OldestRelayParentSession"
+  },
+  "OffenceSendQueueCursor": {
+    "pallet": "StakingAhClient",
+    "storage": "OffenceSendQueueCursor"
+  },
+  "MaxPoolMembers": {
+    "pallet": "NominationPools",
+    "storage": "MaxPoolMembers"
+  },
+  "MaxPoolMembersPerPool": {
+    "pallet": "NominationPools",
+    "storage": "MaxPoolMembersPerPool"
+  },
+  "MaxPools": {
+    "pallet": "NominationPools",
+    "storage": "MaxPools"
+  },
+  "PoolMembers": {
+    "pallet": "NominationPools",
+    "storage": "PoolMembers"
+  },
+  "SubPoolsStorage": {
+    "pallet": "NominationPools",
+    "storage": "SubPoolsStorage"
+  },
+  "LastPoolId": {
+    "pallet": "NominationPools",
+    "storage": "LastPoolId"
+  },
+  "ReversePoolIdLookup": {
+    "pallet": "NominationPools",
+    "storage": "ReversePoolIdLookup"
+  },
+  "Parachains": {
+    "pallet": "Paras",
+    "storage": "Parachains"
+  },
+  "UpcomingParasGenesis": {
+    "pallet": "Paras",
+    "storage": "UpcomingParasGenesis"
+  },
+  "Paras": {
+    "pallet": "Registrar",
+    "storage": "Paras"
+  },
+  "LastSpendPeriod": {
+    "pallet": "Treasury",
+    "storage": "LastSpendPeriod"
+  },
+  "SpendCount": {
+    "pallet": "Treasury",
+    "storage": "SpendCount"
+  },
+  "CurrentSlot": {
+    "pallet": "Babe",
+    "storage": "CurrentSlot"
+  },
+  "GenesisSlot": {
+    "pallet": "Babe",
+    "storage": "GenesisSlot"
+  },
+  "ReferendumCount": {
+    "pallet": "Referenda",
+    "storage": "ReferendumCount"
+  }
+}

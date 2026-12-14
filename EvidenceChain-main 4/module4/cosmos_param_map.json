@@ -1,0 +1,137 @@
+{
+  "MaxValidators": {
+    "subspace": "staking",
+    "key": "MaxValidators"
+  },
+  "UnbondingTime": {
+    "subspace": "staking",
+    "key": "UnbondingTime"
+  },
+  "BondDenom": {
+    "subspace": "staking",
+    "key": "BondDenom"
+  },
+  "HistoricalEntries": {
+    "subspace": "staking",
+    "key": "HistoricalEntries"
+  },
+  "MinCommissionRate": {
+    "subspace": "staking",
+    "key": "MinCommissionRate"
+  },
+  "MaxEntries": {
+    "subspace": "staking",
+    "key": "MaxEntries"
+  },
+  "MinInitialDepositRatio": {
+    "subspace": "gov",
+    "key": "min_initial_deposit_ratio"
+  },
+  "MaxDepositPeriod": {
+    "subspace": "gov",
+    "key": "max_deposit_period"
+  },
+  "MinDeposit": {
+    "subspace": "gov",
+    "key": "min_deposit"
+  },
+  "VotingPeriod": {
+    "subspace": "gov",
+    "key": "voting_period"
+  },
+  "Quorum": {
+    "subspace": "gov",
+    "key": "quorum"
+  },
+  "Threshold": {
+    "subspace": "gov",
+    "key": "threshold"
+  },
+  "VetoThreshold": {
+    "subspace": "gov",
+    "key": "veto_threshold"
+  },
+  "Expedited": {
+    "subspace": "gov",
+    "key": "expedited_voting_period"
+  },
+  "MintDenom": {
+    "subspace": "mint",
+    "key": "MintDenom"
+  },
+  "InflationRateChange": {
+    "subspace": "mint",
+    "key": "InflationRateChange"
+  },
+  "InflationMax": {
+    "subspace": "mint",
+    "key": "InflationMax"
+  },
+  "InflationMin": {
+    "subspace": "mint",
+    "key": "InflationMin"
+  },
+  "GoalBonded": {
+    "subspace": "mint",
+    "key": "GoalBonded"
+  },
+  "BlocksPerYear": {
+    "subspace": "mint",
+    "key": "BlocksPerYear"
+  },
+  "CommunityTax": {
+    "subspace": "distribution",
+    "key": "communitytax"
+  },
+  "BaseProposerReward": {
+    "subspace": "distribution",
+    "key": "baseproposerreward"
+  },
+  "BonusProposerReward": {
+    "subspace": "distribution",
+    "key": "bonusproposerreward"
+  },
+  "WithdrawAddrEnabled": {
+    "subspace": "distribution",
+    "key": "withdrawaddrenabled"
+  },
+  "SignedBlocksWindow": {
+    "subspace": "slashing",
+    "key": "SignedBlocksWindow"
+  },
+  "MinSignedPerWindow": {
+    "subspace": "slashing",
+    "key": "MinSignedPerWindow"
+  },
+  "DowntimeJailDuration": {
+    "subspace": "slashing",
+    "key": "DowntimeJailDuration"
+  },
+  "SlashFractionDoubleSign": {
+    "subspace": "slashing",
+    "key": "SlashFractionDoubleSign"
+  },
+  "SlashFractionDowntime": {
+    "subspace": "slashing",
+    "key": "SlashFractionDowntime"
+  },
+  "MaxBlockGas": {
+    "subspace": "baseapp",
+    "key": "BlockParams"
+  },
+  "MaxTxGas": {
+    "subspace": "baseapp",
+    "key": "BlockParams"
+  },
+  "_subspaces": [
+    "staking",
+    "slashing",
+    "gov",
+    "distribution",
+    "mint",
+    "crisis",
+    "ibc",
+    "transfer",
+    "evidence"
+  ]
+}

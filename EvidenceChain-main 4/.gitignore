@@ -1,0 +1,72 @@
+# =============================================================================
+# EvidenceChain — root .gitignore
+# =============================================================================
+
+# -----------------------------------------------------------------------------
+# Model weights & checkpoints (large binary files — never commit)
+# -----------------------------------------------------------------------------
+*.safetensors
+*.pth
+*.bin
+*.onnx
+**/checkpoint-*/
+**/blockchain_model_results/
+**/my_blockchain_classifier/
+**/update_logs/
+
+# -----------------------------------------------------------------------------
+# Training data — keep directory structure, ignore actual content
+# -----------------------------------------------------------------------------
+training_data/**
+!training_data/**/
+!training_data/**/.gitkeep
+
+# -----------------------------------------------------------------------------
+# Workspace — keep directory structure, ignore actual content
+# workspace/{chain}/docs/     <- generated outputs (reproducible)
+# workspace/{chain}/cache/    <- Docling fetch cache
+# workspace/{chain}/repos/    <- cloned source repos (large)
+# workspace/{chain}/indices/  <- file index JSONL
+# -----------------------------------------------------------------------------
+workspace/**
+!workspace/**/
+!workspace/**/.gitkeep
+workspace/**/repos/
+
+# -----------------------------------------------------------------------------
+# Jupyter notebook output cells & checkpoints
+# -----------------------------------------------------------------------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -----------------------------------------------------------------------------
+# Python
+# -----------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# -----------------------------------------------------------------------------
+# OS / Editor
+# -----------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# -----------------------------------------------------------------------------
+# Credentials & secrets (never commit)
+# -----------------------------------------------------------------------------
+.env
+*.env.*
+.claude/settings.local.json

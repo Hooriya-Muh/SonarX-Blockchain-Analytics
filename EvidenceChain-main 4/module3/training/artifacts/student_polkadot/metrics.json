@@ -1,0 +1,49 @@
+{
+  "chains": [
+    "polkadot"
+  ],
+  "rows": 243,
+  "type_model": {
+    "cv": "stratified_5_fold",
+    "accuracy": 0.7530864197530864,
+    "macro_f1": 0.7210776710690543,
+    "label_counts": {
+      "scalar_parameter": 33,
+      "runtime_state": 90,
+      "semantic_rule": 120
+    }
+  },
+  "route_model": {
+    "cv": "stratified_5_fold",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "label_counts": {
+      "passthrough": 33,
+      "needs_review": 210
+    }
+  },
+  "mechanism_relatedness_model": {
+    "cv": "stratified_5_fold",
+    "accuracy": 1.0,
+    "macro_f1": 1.0,
+    "label_counts": {
+      "1": 118,
+      "0": 354
+    }
+  },
+  "relation_model": {
+    "cv": "stratified_3_fold",
+    "accuracy": 0.9923547400611621,
+    "macro_f1": 0.9440406742826746,
+    "label_counts": {
+      "consulted_in": 220,
+      "derived_from_const": 240,
+      "updated_in": 47,
+      "queried_by": 91,
+      "used_as_delay_for": 21,
+      "used_as_limit_for": 3,
+      "pruned_by": 28,
+      "initialized_in": 4
+    }
+  }
+}
